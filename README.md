@@ -1,6 +1,6 @@
 # Ant Design Select combobox markup repro
 
-Minimal reproduction for Ant Design `Select` rendering a W3C-invalid combobox input.
+This is a minimal reproduction for [`ant-design/ant-design#57904`](https://github.com/ant-design/ant-design/issues/57904).
 
 ## Reproduce
 
